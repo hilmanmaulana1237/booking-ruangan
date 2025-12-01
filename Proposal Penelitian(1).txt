@@ -1,0 +1,244 @@
+﻿
+Perancangan Antarmuka Sistem Booking Ruangan Berbasis Web untuk Meningkatkan Efisiensi dan Kejelasan Informasi Ketersediaan Ruang di Lingkungan Fakultas Sains dan Teknologi
+Proposal Penelitian 
+Diajukan Guna Memenuhi Tugas Mata Kuliah Interaksi Manusia dan Komputer
+Dosen Pengampu:
+ Dr. Cepy Slamet S.T., M.Kom.
+
+
+Disusun Oleh:
+Kelompok 3
+Firman Adi Nugraha		 (1237050016)
+Fadil Mubarok			(1237050144)
+Ma'rip Ramadhan			(1237050018)
+INFORMATIKA KELAS B
+PROGRAM STUDI TEKNIK INFORMATIKA
+FAKULTAS SAINS DAN TEKNOLOGI
+UNIVERSITAS ISLAM NEGERI SUNAN GUNUNG DJATI
+BANDUNG 
+2025
+
+
+Kata pengantar
+
+Puji syukur kehadirat Allah SWT yang telah melimpahkan rahmat dan hidayah-Nya sehingga kami dapat menyelesaikan tugas makalah yang berjudul "Perancangan Antarmuka Sistem Booking Ruangan Berbasis Web untuk Meningkatkan Efisiensi dan Kejelasan Informasi Ketersediaan Ruang di Lingkungan Kampus" dengan baik dan tepat pada waktunya.
+Proposal ini disusun untuk memenuhi tugas mata kuliah Interaksi Manusia dan Komputer. Ucapan terima kasih kami sampaikan kepada Dr. Cepy Slamet, S.T., M.Kom. selaku dosen pengampu mata kuliah Interaksi Manusia dan Komputer yang telah memberikan bimbingan, arahan, serta ilmu yang sangat bermanfaat dalam proses penyusunan makalah ini.
+Kami juga menyampaikan terima kasih kepada semua pihak yang telah membantu dan memberikan dukungan selama penyusunan makalah ini, baik secara langsung maupun tidak langsung.
+Kami menyadari bahwa makalah ini masih jauh dari sempurna, baik dari segi isi maupun penyajiannya. Oleh karena itu, kami sangat mengharapkan kritik dan saran yang membangun demi penyempurnaan makalah ini di masa mendatang. Semoga makalah ini dapat memberikan manfaat serta menjadi bahan referensi yang berguna bagi pembaca.
+
+
+
+Bandung,Desember 2025
+Penyusun
+
+
+
+Daftar isi:
+Kata pengantar	ii
+BAB I	1
+PENDAHULUAN	1
+1.1 Latar Belakang	1
+1.2 Rumusan Masalah	1
+1.3 Tujuan Penelitian	2
+1.4 Manfaat Penelitian	2
+BAB II	3
+TINJAUAN PUSTAKA	3
+2.1 Penelitian Terkait	3
+2.2 Prinsip Usability dalam HCI (Nielsen's Heuristics)	3
+2.3 Teori Design Thinking dan User-Centered Design	4
+2.4 Komparasi Platform E-Commerce Lokal dan Internasional	4
+BAB III	5
+METODOLOGI PENELITIAN	5
+3.1 Pendekatan Penelitian	5
+3.2 Populasi dan Sampel	5
+3.3 Tahapan Penelitian	6
+3.4 Pengujian Prototipe	7
+3.6 Definisi Operasional Variabel	8
+BAB IV	9
+HASIL DAN PEMBAHASAN	9
+Daftar Pustaka	9
+
+
+
+
+
+BAB I 
+ PENDAHULUAN
+1.1 Latar Belakang
+Perkembangan teknologi informasi di lingkungan pendidikan tinggi semakin mendorong kebutuhan akan sistem yang efisien dan mudah digunakan, termasuk dalam pengelolaan sarana dan prasarana kampus. Salah satu aktivitas penting dalam kegiatan akademik adalah pemesanan atau penggunaan ruang kelas dan laboratorium. Namun, pada kenyataannya, banyak mahasiswa dan dosen masih mengalami kesulitan dalam mengetahui ketersediaan ruang, karena sistem yang digunakan masih bersifat manual dan belum terintegrasi secara digital.
+Proses pemesanan ruang yang dilakukan dengan cara menanyakan langsung kepada pihak administrasi sering kali menimbulkan keterlambatan informasi, benturan jadwal, dan ketidakefisienan waktu. Selain itu, tidak adanya notifikasi atau umpan balik yang jelas setelah melakukan pemesanan membuat pengguna ragu apakah ruang telah berhasil dibooking atau belum.
+Dari sudut pandang Interaksi Manusia dan Komputer (IMK), permasalahan ini menunjukkan kurangnya penerapan prinsip dasar seperti visibility (kejelasan status sistem), feedback (umpan balik sistem terhadap tindakan pengguna), dan user control (kendali pengguna atas interaksi). Ketiga aspek tersebut sangat penting agar pengguna dapat memahami status sistem dan merasa yakin terhadap setiap tindakan yang dilakukan.
+Melihat permasalahan tersebut, diperlukan suatu sistem yang dapat menampilkan ketersediaan ruang secara real-time, memberikan notifikasi setelah pemesanan berhasil, serta memungkinkan pengguna untuk melakukan pembatalan atau perubahan jadwal dengan mudah. Sistem ini diharapkan tidak hanya meningkatkan efisiensi, tetapi juga memberikan pengalaman pengguna yang lebih baik dan sesuai dengan prinsip desain antarmuka yang berpusat pada pengguna (user-centered design).
+Dengan demikian, penelitian ini bertujuan untuk merancang antarmuka sistem booking ruangan berbasis web yang memudahkan pengguna dalam mengakses informasi ketersediaan ruang, melakukan pemesanan dengan cepat, serta memperoleh umpan balik yang jelas. Penelitian ini juga menjadi penerapan nyata konsep-konsep IMK dalam konteks kebutuhan non akademik di lingkungan kampus.
+
+1.2 Rumusan Masalah
+Berdasarkan latar belakang di atas, maka rumusan masalah dalam penelitian ini adalah sebagai berikut:
+1. Bagaimana merancang antarmuka sistem booking ruangan yang dapat menampilkan ketersediaan ruang secara real-time dan mudah dipahami pengguna?
+2. Bagaimana sistem dapat memberikan feedback atau notifikasi yang jelas setelah proses booking berhasil dilakukan?
+3. Bagaimana merancang fitur pembatalan dan perubahan jadwal booking agar tetap efisien dan mudah diakses oleh pengguna?
+
+1.3 Tujuan Penelitian
+ Adapun tujuan dari penelitian ini adalah:
+1. Merancang antarmuka sistem booking ruangan berbasis web yang intuitif dan mudah digunakan oleh mahasiswa serta dosen.
+2. Mengimplementasikan fitur notifikasi dan umpan balik setelah proses pemesanan agar pengguna mendapatkan kepastian atas tindakannya.
+3. Mengembangkan fitur pembatalan dan pengubahan jadwal yang memberikan fleksibilitas bagi pengguna tanpa mengganggu jadwal ruang lain.
+4. Menerapkan prinsip-prinsip Interaksi Manusia dan Komputer dalam proses perancangan dan evaluasi antarmuka sistem
+
+1.4 Manfaat Penelitian
+Penelitian ini diharapkan dapat memberikan manfaat sebagai berikut:
+1. Manfaat Teoretis
+* Memberikan kontribusi terhadap penerapan prinsip-prinsip IMK, khususnya dalam aspek usability dan user-centered design pada sistem informasi berbasis web.
+2. Manfaat Praktis
+* Mempermudah mahasiswa dan dosen dalam mengetahui ketersediaan ruang secara cepat dan akurat.
+* Meningkatkan efisiensi proses administrasi pemesanan ruang di kampus.
+* Menjadi referensi bagi pengembang sistem dalam merancang antarmuka yang sesuai dengan kebutuhan pengguna.
+
+BAB II 
+TINJAUAN PUSTAKA
+2.1 Penelitian Terkait
+ Beberapa penelitian terdahulu telah menunjukkan bahwa penerapan pendekatan User-Centered Design (UCD) dan Heuristic Evaluation efektif dalam meningkatkan kualitas pengalaman pengguna pada sistem berbasis web dan aplikasi pendidikan.
+Penelitian yang dilakukan oleh Nurhayati et al. (2022) menunjukkan bahwa penerapan UCD dalam pengembangan sistem peminjaman ruang kelas mampu meningkatkan kepuasan pengguna hingga 85%. Hal ini karena pengguna dilibatkan secara langsung dalam proses perancangan antarmuka melalui wawancara dan uji coba iteratif.
+
+Sementara itu, Andriani dan Setiawan (2023) menjelaskan bahwa evaluasi heuristik dengan prinsip Nielsen dapat mengidentifikasi hingga 70% masalah usability sebelum sistem dirilis. Prinsip seperti visibility of system status dan user control terbukti membantu mengurangi kebingungan pengguna saat berinteraksi dengan sistem reservasi ruang.
+Penelitian lain oleh Rahmawati (2021) mengenai desain antarmuka sistem informasi laboratorium di perguruan tinggi juga menemukan bahwa keberadaan fitur notifikasi dan tampilan jadwal real-time secara signifikan menurunkan kesalahan pemesanan ruang.
+Dari berbagai penelitian tersebut dapat disimpulkan bahwa desain antarmuka yang melibatkan pengguna secara aktif serta menerapkan evaluasi usability mampu meningkatkan efektivitas dan efisiensi sistem pemesanan ruang. Namun, masih sedikit penelitian yang secara spesifik menyoroti perancangan antarmuka sistem booking ruang berbasis web di lingkungan kampus dengan penerapan prinsip IMK secara menyeluruh. Oleh karena itu, penelitian ini diharapkan dapat mengisi celah tersebut
+
+2.2 Prinsip Usability dalam Interaksi Manusia dan Komputer (Nielsen's Heuristics)
+ Dalam ranah Interaksi Manusia dan Komputer (IMK), prinsip usability merupakan dasar dalam mengevaluasi kualitas suatu antarmuka. Jakob Nielsen (1994) merumuskan sepuluh prinsip heuristik yang hingga kini menjadi acuan utama dalam menilai kebergunaan (usability) suatu sistem.
+Kesepuluh prinsip tersebut meliputi:
+1. Visibility of system status - Sistem harus selalu memberi tahu pengguna tentang apa yang sedang terjadi.
+2. Match between system and the real world - Sistem menggunakan bahasa dan konsep yang mudah dipahami pengguna.
+3. User control and freedom - Pengguna dapat dengan mudah membatalkan atau memperbaiki kesalahan.
+
+4. Consistency and standards - Desain harus konsisten dalam istilah, warna, dan tata letak.
+5. Error prevention - Sistem mencegah kesalahan sebelum terjadi.
+6. Recognition rather than recall - Antarmuka membantu pengguna mengenali opsi daripada menghafal.
+7. Flexibility and efficiency of use - Sistem dapat digunakan baik oleh pengguna baru maupun berpengalaman.
+8. Aesthetic and minimalist design - Desain sederhana dan tidak menampilkan informasi yang berlebihan.
+9. Help users recognize, diagnose, and recover from errors - Sistem membantu pengguna mengatasi kesalahan.
+10. Help and documentation - Tersedia bantuan yang mudah diakses bila diperlukan.
+Dalam konteks penelitian ini, prinsip-prinsip tersebut digunakan sebagai pedoman dalam merancang dan mengevaluasi antarmuka sistem booking ruangan. Misalnya, visibility of system status diterapkan dengan menampilkan status ruang kosong secara real-time, user control and freedom diimplementasikan melalui fitur pembatalan pemesanan, serta feedback diberikan melalui notifikasi keberhasilan booking.
+
+2.3 Teori User-Centered Design (UCD) dan Heuristic Evaluation
+User-Centered Design (UCD) merupakan pendekatan desain yang berfokus pada kebutuhan, keterbatasan, dan preferensi pengguna. Menurut ISO 9241-210, proses UCD meliputi empat tahap utama:
+1. Understand and specify the context of use - Memahami siapa pengguna, tujuan mereka, dan lingkungan penggunaan sistem.
+2. Specify user requirements - Menentukan kebutuhan dan ekspektasi pengguna.
+3. Produce design solutions - Membuat desain antarmuka berdasarkan hasil analisis kebutuhan.
+4. Evaluate designs against requirements - Melakukan evaluasi terhadap desain dengan melibatkan pengguna.
+Pendekatan ini memastikan bahwa pengguna terlibat dalam setiap tahap pengembangan sistem, sehingga antarmuka yang dihasilkan benar-benar sesuai dengan kebutuhannya.
+Selain itu, metode Heuristic Evaluation digunakan untuk menilai kualitas antarmuka berdasarkan prinsip-prinsip Nielsen. Evaluasi ini dilakukan oleh beberapa evaluator ahli untuk mengidentifikasi masalah usability seperti navigasi yang tidak konsisten, kurangnya umpan balik visual, atau tata letak yang membingungkan.
+Dalam penelitian ini, kedua pendekatan tersebut - UCD dan Heuristic Evaluation - akan digunakan secara terpadu untuk menghasilkan desain antarmuka sistem booking ruang yang intuitif, efisien, dan mudah digunakan oleh mahasiswa serta dosen.
+2.4 Sistem Booking Ruangan di Lingkungan Kampus
+Sistem booking ruangan merupakan aplikasi yang memungkinkan pengguna (mahasiswa, dosen, atau staf) untuk melakukan pemesanan ruang kelas, laboratorium, atau ruang rapat secara daring. Beberapa perguruan tinggi telah mengembangkan sistem serupa, namun sebagian besar masih menghadapi kendala dalam aspek antarmuka dan kemudahan penggunaan.
+Sistem manual yang mengharuskan konfirmasi ke pihak administrasi sering kali menyebabkan keterlambatan informasi dan potensi tumpang tindih jadwal. Sementara itu, sistem digital yang telah ada terkadang belum menampilkan informasi ketersediaan ruang secara real-time atau tidak memberikan notifikasi yang jelas kepada pengguna.
+Penelitian ini bertujuan untuk merancang antarmuka sistem booking ruang yang mengutamakan kesederhanaan, kejelasan informasi, dan umpan balik yang efektif, sesuai dengan prinsip usability dalam IMK. Diharapkan sistem ini dapat menjadi solusi atas permasalahan keterlambatan informasi dan kesalahan booking yang masih sering terjadi di lingkungan kampus.
+
+
+BAB III 
+METODOLOGI PENELITIAN
+3.1 Pendekatan Penelitian
+Penelitian ini menggunakan pendekatan deskriptif kualitatif-kuantitatif campuran (mixed-method) dengan dasar teori User-Centered Design (UCD) dan Design Thinking. Pendekatan ini dipilih karena memungkinkan peneliti untuk memahami kebutuhan, perilaku, serta pengalaman pengguna (kualitatif), sekaligus mengukur tingkat usability dan kepuasan pengguna secara terukur (kuantitatif).
+Kerangka penelitian menggabungkan lima tahap utama Design Thinking - Empathize, Define, Ideate, Prototype, dan Test - dengan empat siklus UCD - Understand, Identify, Design, dan Evaluate.
+Kombinasi tersebut menghasilkan tiga blok utama:
+1. Empathize-Understand,
+2. Define-Ideate-Identify-Design,
+3. Prototype-Test-Evaluate.
+Model integratif ini memastikan seluruh keputusan desain sistem booking ruang didasarkan pada data empiris dari pengguna, bukan asumsi desainer.
+3.2 Populasi dan Sampel
+Populasi penelitian ini adalah mahasiswa dan dosen di lingkungan kampus yang aktif menggunakan fasilitas ruang kelas atau laboratorium dan pernah melakukan proses peminjaman atau reservasi ruang.
+Teknik pengambilan sampel yang digunakan adalah purposive sampling, dengan kriteria partisipan sebagai berikut:
+1. Mahasiswa aktif atau dosen di lingkungan kampus.
+2. Pernah melakukan peminjaman ruang minimal dua kali dalam satu semester terakhir.
+3. Pernah mengalami kesulitan dalam mengetahui ketersediaan ruang.
+4. Bersedia berpartisipasi dalam wawancara dan uji coba prototipe.
+Jumlah sampel yang digunakan sebanyak 15 orang, sesuai dengan prinsip Nielsen & Norman Group yang menyatakan bahwa 5-15 pengguna sudah mampu mengungkap ≥85% masalah usability utama pada sistem berbasis antarmuka pengguna.
+3.3 Tahapan Penelitian
+Penelitian dilakukan melalui tiga blok utama berdasarkan integrasi UCD dan Design Thinking, yaitu:
+A. Empathize-Understand
+* Melakukan observasi dan wawancara kepada mahasiswa dan dosen untuk memahami permasalahan dalam proses peminjaman ruang.
+* Menyebarkan kuesioner daring untuk mengetahui kebiasaan pengguna, frekuensi peminjaman, serta kesulitan yang dialami.
+* Mengukur tingkat kepuasan awal menggunakan Single Ease Question (SEQ) skala 1-7.
+B. Define-Ideate-Identify-Design
+* Mengelompokkan hasil wawancara ke dalam Affinity Diagram untuk menemukan pain point utama, seperti:
+1. Tidak tahu ruang mana yang kosong,
+2. Harus konfirmasi manual ke admin,
+3. Tidak ada notifikasi setelah pemesanan.
+* Mengembangkan ide solusi menggunakan metode Crazy 8's.
+* Mendesain wireframe low-fidelity di atas kertas, lalu mengonversinya menjadi prototipe high-fidelity menggunakan Figma dengan fitur utama:
+1. Tampilan ruang kosong secara real-time,
+2. Notifikasi booking berhasil,
+3. Fitur pembatalan dan riwayat booking.
+C. Prototype-Test-Evaluate
+* Menguji prototipe melalui dua instrumen utama:
+1. Maze Testing → mengukur efektivitas interaksi pengguna.
+2. System Usability Scale (SUS) → mengukur persepsi kepuasan pengguna terhadap sistem.
+* Melakukan evaluasi hasil dan memperbaiki desain berdasarkan feedback pengguna.
+
+3.4 Pengujian Prototipe
+a. Maze Testing
+Maze digunakan untuk mensimulasikan tiga skenario tugas berikut:
+* T1: Melihat jadwal ruang kosong dan memilih ruang untuk dipesan ≤30 detik.
+* T2: Melakukan proses booking dan memastikan notifikasi berhasil muncul.
+* T3: Membatalkan atau mengubah jadwal booking yang telah dibuat.
+Parameter yang diukur:
+1. Completion rate (%) - tingkat keberhasilan penyelesaian tugas.
+2. Misclick rate (%) - frekuensi kesalahan klik.
+3. Average time on task (detik) - waktu penyelesaian tugas.
+4. Directness ratio - rasio klik optimal terhadap total klik.
+
+
+
+b. System Usability Scale (SUS)
+Setelah uji Maze, responden mengisi kuesioner SUS versi Bahasa Indonesia dengan 10 item pernyataan (skala Likert 1-5).
+Interpretasi hasil:
+* SUS ≥ 70 → usability tergolong acceptable.
+* SUS 50-69 → perlu perbaikan minor.
+* SUS < 50 → perlu redesign menyeluruh.
+3.5 Flowchart Penelitian
+Flowchart tiga fase disajikan secara visual berikut:
+
+Gate Evaluasi (Setiap Fase)
+Setiap fase penelitian memiliki tahapan evaluasi (gate) untuk memastikan hasil yang diperoleh sesuai dengan kriteria usability dan kebutuhan pengguna. Terdapat tiga gate utama sebagai berikut:
+1. Gate 1 - Validasi Pain Point Pengguna
+Tujuan: Memastikan bahwa permasalahan yang diidentifikasi benar-benar relevan dan signifikan.
+Kriteria keberhasilan:
+* ≥80% responden menyatakan setidaknya dua pain point serupa, seperti tampilan terlalu padat, navigasi membingungkan, atau kesulitan menemukan fitur utama.
+* Hasil wawancara dan kuesioner menunjukkan konsistensi antara temuan kualitatif dan kuantitatif.
+2. Gate 2 - Evaluasi Desain Awal (Heuristic Evaluation)
+Tujuan: Menilai prototipe dari aspek prinsip usability Nielsen, sebelum dilakukan pengujian pengguna.
+Kriteria keberhasilan:
+* Konsistensi ikon dan warna terpenuhi.
+* Kontras warna dan keterbacaan teks sesuai standar WCAG 2.1 (minimal rasio 4.5:1).
+* Ukuran area sentuh (tap target) minimal 48 × 48 px.
+* Tidak ditemukan kesalahan navigasi mayor (>15% pada uji coba internal).
+3. Gate 3 - Validasi Usability dan Kinerja Prototipe
+Tujuan: Mengukur tingkat kemudahan, efisiensi, dan kepuasan pengguna saat menggunakan prototipe "ShopBandung".
+Kriteria keberhasilan:
+* Skor System Usability Scale (SUS) ≥ 70, dikategorikan sebagai Acceptable.
+* Completion Rate ≥ 85% untuk tiga skenario tugas utama (T1-T3) dalam Maze Testing.
+* Misclick Rate ≤ 10%, menunjukkan navigasi efektif.
+* Durasi rata-rata tugas (time-on-task) berada dalam rentang efisien (≤30 detik untuk T1).
+
+3.6 Definisi Operasional Variabel
+VariabelDefinisiIndikatorSkalaUsabilityTingkat kemudahan dan efektivitas pengguna dalam menggunakan prototipe sistem booking ruangan berbasis web.Skor System Usability Scale (SUS), completion rate, misclick rateSUS 0-100, %EngagementTingkat keterlibatan dan kenyamanan pengguna selama interaksi dengan sistem.Skor Single Ease Question (SEQ), durasi penyelesaian tugas (time-on-task), jumlah klik berulang (repeat click)1-7, detik, jumlahPain PointHambatan atau masalah utama yang dialami pengguna saat menggunakan sistemdalam hasil wawancara dan observasi.Kualitatif (tematik)Relevansi LokalTingkat kesesuaian fitur sistem dengan kebutuhan dan kebijakan penggunaan ruang di lingkungan kampusPersentase responden yang menyatakan fitur seperti "konfirmasi admin fakultas", "notifikasi jadwal dosen", atau "aturan peminjaman ruang lokal" dianggap penting.%
+BAB IV 
+ HASIL DAN PEMBAHASAN
+
+
+
+Daftar Pustaka
+[1] Nurhayati, S., Ramdani, A., & Putra, M. (2022). Penerapan User-Centered Design dalam Pengembangan Sistem Peminjaman Ruangan di Perguruan Tinggi. Jurnal Teknologi Informasi dan Komunikasi, 9(3), 112-120.
+[2] Andriani, R., & Setiawan, D. (2023). Evaluasi Heuristik pada Sistem Reservasi Ruangan Berbasis Web untuk Meningkatkan Usability. Jurnal Informatika dan Rekayasa Perangkat Lunak, 7(2), 88-97.
+[3] Rahmawati, L. (2021). Perancangan Antarmuka Sistem Informasi Laboratorium Menggunakan Prinsip Usability Nielsen. Jurnal Sistem Informasi, 17(1), 25-34.
+[4] Nielsen, J. (1994). Usability Engineering. Academic Press.
+[5] ISO 9241-210. (2019). Human-centred design for interactive systems. International Organization for Standardization.
+[6] Purnomo, H., & Santoso, H. B. (2023). User-Centered Design for Web Applications Supporting Higher Education Facilities. Journal of Information Systems, 19(2), 45-53.
+[7] Muthmaina, A. M., Nurhalisa, N., Idris, N., Rizal, M., & Harlang, M. (2025). Analisis Penggunaan Wireframing dan Prototyping pada UI/UX dalam Sistem Akademik. Jurnal Bisnis Digital dan Teknologi, 1(1), 21-30.
+[8] Beauty, I. N. L. L., Azzahra, A. K., Dinda, A. P. M., & Maulana, H. (2025). Perancangan UI/UX Aplikasi Akademik Menggunakan Metode User Centered Design. SANTIKA, 5(2), 343-349.
+[9] Google, Temasek, & Bain & Company. (2025). e-Conomy SEA Report 2025: Southeast Asia's Digital Economy.
+
+
+
+2
+
+
